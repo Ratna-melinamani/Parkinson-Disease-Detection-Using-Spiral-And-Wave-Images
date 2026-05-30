@@ -86,6 +86,3 @@ Future Improvements
 * Cloud-Based Deployment
 * Patient History Management
 
-## Author
-
-Developed as an academic machine learning project for Parkinson's Disease detection using Spiral and Wave Images with Deep Learning and Xception Architecture.
