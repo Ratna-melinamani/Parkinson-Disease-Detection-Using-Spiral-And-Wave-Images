@@ -37,7 +37,7 @@ The project uses spiral and wave drawing datasets collected from individuals wit
 Installation and Setup
 
  Clone the Repository
-git clone https://github.com/shwethakunachigi/Parkinson-Disease-Detection-Using-Spiral-And-Wave-Images.git
+git clone https://github.com/Ratna-melinamani/Parkinson-Disease-Detection-Using-Spiral-And-Wave-Images.git
 
 Navigate to the Project Directory
 cd Parkinson-Disease-Detection-Using-Spiral-And-Wave-Images
